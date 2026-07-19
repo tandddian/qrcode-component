@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | QR code component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        background: #D6E2F0;
+        display: flex;
+      }
+      
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+      .container {
+        display: grid;
+        flex-direction: column;
+        width: 100%;
+        grid-template-columns: 1fr 166px 1fr;
+      }
+      .qrcode {
+        grid-column: 2 / 3;
+        height: 252px;
+        padding-top: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: #ffffff;
+        border-radius: 10px;
+        justify-content: space-between;
+        margin: 0;
+        
+        /* justify-content:center; */
+      }
+
+      .qrcode p {
+        margin: 0;
+      }
+
+      img {
+        width: 147px;
+        height: 149px;
+        border-radius: 5px;
+        flex-shrink: 0;
+        
+      }
+      .description {
+        flex: 1;
+        margin-top: 12px;
+      }
+      .title-1 {
+        width: 136px;
+        height: 31px;
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 10px;
+        line-height: normal;
+        text-align: center;
+        letter-spacing: 0em;
+      }
+      .title-2 {
+        width: 126px;
+        height: 24px;
+        font-family: "Inter", sans-serif;
+        color: #8E8E93;
+        font-weight: 500;
+        font-size: 7px;
+        line-height: 12px;
+        letter-spacing: 0em;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="qrcode">
+        <p class="img">
+          <img src="./images/image-qr-code.png"
+            alt="Scan this QR Code to visit Frontend Mentor">
+        </p>
+        <div class="description">
+          <p class="title-1">
+            Improve your front-end skills by building projects
+          </p>
+          <p class="title-2">
+            Scan the QR code to visit Frontend Mentor and take your coding skills
+            to the next level
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
